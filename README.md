@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="Profile Banner" width="100%" />
+  <img src="./Banner.png" alt="Profile Banner" width="100%" />
   
   <h1>Hola, soy Victor (Jano) 👋 | Hi, I'm Victor (Jano)</h1>
   <p><strong>IT Manager (DEV/OPS) • Data Science & Cloud Architecture • Maker & 3D Printing</strong></p>
