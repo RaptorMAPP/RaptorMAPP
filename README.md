@@ -5,7 +5,7 @@
   <p><strong>IT Manager (DEV/OPS) • Data Science & Cloud Architecture • Maker & 3D Printing</strong></p>
 
   <p>
-    <a href="https://linkedin.com/in/victor-ramos-puebla">
+    <a href="[https://linkedin.com/in/victor-ramos-puebla](https://www.linkedin.com/in/victor-ramos-puebla-a9473a133/)">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://instagram.com/matriz3dlab">
@@ -55,6 +55,6 @@ I lead software development, solutions architecture, and operational automation 
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=RaptorMAPP&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaptorMAPP&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
